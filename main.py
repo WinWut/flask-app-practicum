@@ -26,7 +26,7 @@ def index():
                            news_items=news_items.values())
 
 
-@app.route('/news/<id>/')
+@app.route('/news/<int:id>/')
 def show_news_item(id):
     news_item=news_items[int(id)]
     return render_template('news_item.html',
