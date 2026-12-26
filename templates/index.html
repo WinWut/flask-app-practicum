@@ -4,8 +4,15 @@
 
     <ul>
       {% for item in news_items %}
-        <li><a href="{{url_for('show_news_items',id=item.id)}}">{{item.title}}</a></li>
+        <li><a href="{{url_for('show_news_item',id=item.id)}}">{{item.title}}</a></li>
       {% endfor %}
     </ul>
+
+    <form>
+      Title: <input name="title"/><br />
+      Body: <textarea name="body"></textarea><br />
+      <input type="submit" value="Save"/>
+    </form>
+
   </body>
 </html>
